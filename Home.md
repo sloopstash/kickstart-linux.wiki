@@ -178,28 +178,33 @@ $ VAGRANT_CWD=./vagrant/ubuntu-22-04/virtualbox/amd64/server vagrant halt
  $ sudo VAGRANT_CWD=./vagrant/alma-linux-8/virtualbox/amd64/server vagrant halt
 ```
 
+
 ## Troubleshooting
 
 ### Common Issues
 
-1. Virtual Machine Fails to Boot
+**1. Virtual Machine Fails to Boot**
 
   If your virtual machine fails to boot or encounters errors during the process, please check the following:
+
+* Ensure that virtualization technology is enabled in the BIOS settings of your host machine.
 * Verify that your host machine meets the system requirements.
 * Ensure that VirtualBox and Vagrant are properly installed and updated.
 * Check if your third-party antivirus has enabled its internal setting to use hardware virtualization for its scanning. This setting can interfere with VirtualBox. If encountered, disable the antivirus setting for hardware virtualization.
 
-2. SSH Connection Issues
+**2. SSH Connection Issues**
 
   If you encounter issues with SSH connections to the virtual machine:
-     * Confirm that the SSH key is generated and associated correctly.
-     * Check firewall settings that may be blocking the SSH connection.
 
-3. Resource Allocation Problems
+* Confirm that the SSH key is generated and associated correctly.
+* Check firewall settings that may be blocking the SSH connection.
+
+**3. Resource Allocation Problems**
 
   If you experience resource-related problems:
-     * Adjust the CPU and memory settings in the vagrant file to meet your requirements.
-     * Check if other applications are consuming significant resources on your host machine.
+
+* Adjust the CPU and memory settings in the vagrant file to meet your requirements.
+* Check if other applications are consuming significant resources on your host machine.
 
 
 ## Solution Guidelines
