@@ -185,9 +185,9 @@ $ VAGRANT_CWD=./vagrant/ubuntu-22-04/virtualbox/amd64/server vagrant halt
 1. Virtual Machine Fails to Boot
 
   If your virtual machine fails to boot or encounters errors during the process, please check the following:
-     * Verify that your host machine meets the system requirements.
-     * Ensure that VirtualBox and Vagrant are properly installed and updated.
-     * Check if your third-party antivirus has enabled its internal setting to use hardware virtualization for its scanning. This setting can interfere with VirtualBox. If encountered, disable the antivirus setting for hardware virtualization.
+* Verify that your host machine meets the system requirements.
+* Ensure that VirtualBox and Vagrant are properly installed and updated.
+* Check if your third-party antivirus has enabled its internal setting to use hardware virtualization for its scanning. This setting can interfere with VirtualBox. If encountered, disable the antivirus setting for hardware virtualization.
 
 2. SSH Connection Issues
 
