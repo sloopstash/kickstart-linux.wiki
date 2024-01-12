@@ -1,7 +1,7 @@
 ## Install VirtualBox
-- Linux Ubuntu: [How to install VirtualBox on Linux Ubuntu host machine?](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-linux-ubuntu-18-04-desktop-machine)
-- Windows 10/11: [How to install VirtualBox on Windows host machine?](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-windows-10-11-desktop-machine)
-- Mac: [How to install VirtualBox on Mac host machine?](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-mac-desktop-machine)
+- [Linux Ubuntu](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-linux-ubuntu-18-04-desktop-machine)
+- [Windows 10/11](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-windows-10-11-desktop-machine)
+- [Mac](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-mac-desktop-machine)
 
 ## Install and configure Git Bash
 - If you have a host machine that runs Linux Ubuntu or Mac operating system, then you don't need to install Git Bash. You can use the default terminal to run commands.
