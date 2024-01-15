@@ -1,4 +1,4 @@
-# Prerequesties for kickstart-linux
+# Prerequisites for kickstart-linux
 
 If you have a host machine that runs Linux Ubuntu or Mac operating system, then you don't need to install Git Bash. You can use the default terminal to run commands.
 
