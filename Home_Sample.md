@@ -20,7 +20,7 @@ Follow the instructions to install and configure the tools required for creating
 ## Download Linux starter-kit 
 
 **Windows 10/11**  
-```
+```bash
 # Download Linux starter-kit from GitHub to local filesystem path.
 $ git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstart-linux  
   
@@ -30,7 +30,7 @@ $ sudo chown -R $USER:$USER /opt/kickstart-linux
 
 ```    
 **Mac**
-```
+```bash
 # Download Linux starter-kit from GitHub to local filesystem path.
 $ sudo git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstart-linux
   
@@ -40,7 +40,7 @@ $ sudo chown -R $USER /opt/kickstart-linux
 
 ```   
 **Linux Ubuntu**  
-```
+```bash
 # Download Linux starter-kit from GitHub to local filesystem path.
 $ sudo git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstart-linux
   
