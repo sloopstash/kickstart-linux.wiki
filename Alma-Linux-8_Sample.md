@@ -1,10 +1,9 @@
-Build and Manage Alma Linux 8 using VirtualBox provider
+## Alma Linux 8 AMD64 server edition
 
-## VirtualBox
+## VirtualBox  
+Follow the instructions to build and manage virtual machine using Vagrant and VirtualBox hypervisor software. 
 
-### AMD64 
-
-**Windows 10/11**  
+### Windows 10/11
 Open Git Bash terminal in administrator mode and use the below commands to build and boot the AlmaLinux 8 virtual machine effectively.
   
 ```  
@@ -33,7 +32,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 ```  
   
 
-**Linux Ubuntu & Mac**  
+### Linux Ubuntu & Mac
 Open the terminal and use the below commands to build and boot the AlmaLinux 8 virtual machine effectively.
 
 ```  
