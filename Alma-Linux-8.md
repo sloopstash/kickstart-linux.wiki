@@ -1,4 +1,4 @@
-## $${\color{blue}VirtualBox}$$
+## VirtualBox
 Follow the instructions to build and manage Alma Linux 8 virtual machine using Vagrant and VirtualBox hypervisor software. 
 
 
