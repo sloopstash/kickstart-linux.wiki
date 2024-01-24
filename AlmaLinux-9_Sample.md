@@ -1,5 +1,5 @@
 ## VirtualBox   
-Follow the instructions to build and manage AlmaLinux 9 virtual machine using Vagrant and VirtualBox hypervisor software.  
+Follow the instructions to build and manage Alma Linux 9 virtual machine using Vagrant and VirtualBox hypervisor software.  
   
 
 ## Alma Linux 8 AMD64 server edition  
