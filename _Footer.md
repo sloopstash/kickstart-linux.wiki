@@ -1,4 +1,4 @@
-## Links 
+### Further reading
 
 * [Alma Linux 8](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8)  
 * [Alma Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-9)  
