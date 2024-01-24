@@ -7,8 +7,7 @@ Follow the instructions to build and manage Alma Linux 8 virtual machine using V
 ##### Windows 10/11
 Open Git Bash terminal in administrator mode and use the below commands to build and boot the Alma Linux 8 virtual machine effectively.
   
-```  
-$\color{green}{Switch\ to\ Linux\ starter-kit\ directory}$
+``` ruby 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
