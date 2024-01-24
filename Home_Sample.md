@@ -1,5 +1,5 @@
 
-Follow the instructions to install and configure the tools required for creating and maintaining virtual machines.
+Follow the instructions to install and configure the tools required for creating and maintaining Linux virtual machines.
      
   
 ## Install VirtualBox 
