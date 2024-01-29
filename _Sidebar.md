@@ -89,7 +89,7 @@
 - [Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9#Linux-Ubuntu-&-Mac)
 
 ***
-#### :link: **[Rocky Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9)**  
+### :link: **[Rocky Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9)**  
   
 **VirtualBox**   
  `` AMD64 server edition``  
