@@ -8,7 +8,7 @@
 :link: **[Alma Linux 8](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8)**  
 - [VirtualBox](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8#VirtualBox)  
   - [AMD64 server edition](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8#AMD64-server-edition)
-    - [Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8#Windows10/11)  
+    - [Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8#Windows1011)  
     - [Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8#Linux-Ubuntu&Mac)
 
 ***
