@@ -67,8 +67,8 @@
 **VirtualBox**   
 > ``AMD64 server edition``  
   
-- [Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-8#Windows-10/11)   
-- [Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-8#Linux-Ubuntu-&-Mac)
+- [Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9#Windows-10/11)   
+- [Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9#Linux-Ubuntu-&-Mac)
 
 ***
 :link: **[Rocky Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9)**  
@@ -76,7 +76,24 @@
 **VirtualBox**   
 > AMD64 server edition  
   
-- [Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-8#Windows-10/11)   
-- [Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-8#Linux-Ubuntu-&-Mac)
+- [Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9#Windows-10/11)   
+- [Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9#Linux-Ubuntu-&-Mac)
+
+***
+:link: **[Rocky Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9)**  
+  
+**VirtualBox**   
+ AMD64 server edition  
+  
+- [Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9#Windows-10/11)   
+- [Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9#Linux-Ubuntu-&-Mac)
+
+***
+:link: **[Rocky Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9)**  
+  
+**VirtualBox**   
+ `` AMD64 server edition``  
+   - [Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9#Windows-10/11)   
+   - [Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9#Linux-Ubuntu-&-Mac)
 
 ***
