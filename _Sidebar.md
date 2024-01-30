@@ -1,7 +1,8 @@
 :link: **[Home](https://github.com/sloopstash/kickstart-linux/wiki)**  
 ***
-:link: **[Alma Linux 8](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8)**  
-[Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8#Windows-1011) | [Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8#Linux-Ubuntu--Mac)
+**[Alma Linux 8](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8)**  
+[Windows 10/11](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8#Windows-1011)  
+[Linux Ubuntu & Mac](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8#Linux-Ubuntu--Mac)
 
 ***
 :link: **[Alma Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-9)**  
