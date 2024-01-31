@@ -12,22 +12,22 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Boot AlmaLinux 9 VM using Vagrant.
+ # Boot Alma Linux 9 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant up
 
- # SSH to AlmaLinux 9 VM using Vagrant.
+ # SSH to Alma Linux 9 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant ssh 
 
- # Provision AlmaLinux 9 VM using Vagrant.
+ # Provision Alma Linux 9 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant provision
  
- # Exit from AlmaLinux 9 VM.
+ # Exit from Alma Linux 9 VM.
  $ exit
 
- # Halt Linux AlmaLinux 9 VM using Vagrant.
+ # Halt Linux Alma Linux 9 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant halt  
 
- # Destroy Linux AlmaLinux 9 VM using Vagrant.
+ # Destroy Linux Alma Linux 9 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant destroy
 
 ```  
@@ -41,22 +41,22 @@ Open the terminal and use the below commands to build and boot the Alma Linux 9 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Boot AlmaLinux 9 VM using Vagrant.
+ # Boot Alma Linux 9 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant up
 
- # SSH to AlmaLinux 9 VM using Vagrant.
+ # SSH to Alma Linux 9 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant ssh  
 
- # Provision AlmaLinux 9 VM using Vagrant.
+ # Provision Alma Linux 9 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant provision
  
- # Exit from AlmaLinux 9 VM.
+ # Exit from Alma Linux 9 VM.
  $ exit
 
- # Halt Linux AlmaLinux 9 VM using Vagrant.
+ # Halt Linux Alma Linux 9 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant halt 
 
- # Destroy Linux AlmaLinux 9 VM using Vagrant.
+ # Destroy Linux Alma Linux 9 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/alma-linux-9/virtualbox/amd64/server vagrant destroy
 
 ```  
