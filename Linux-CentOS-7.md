@@ -11,22 +11,22 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Boot CentOS 7 VM using Vagrant.
+ # Boot Linux CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant up
 
- # SSH to CentOS 7 VM using Vagrant.
+ # SSH to Linux CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant ssh 
 
- # Provision CentOS 7 VM using Vagrant.
+ # Provision Linux CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant provision
  
- # Exit from CentOS 7 VM.
+ # Exit from Linux CentOS 7 VM.
  $ exit
 
- # Halt CentOS 7 VM using Vagrant.
+ # Halt Linux CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant halt  
 
- # Destroy CentOS 7 VM using Vagrant.
+ # Destroy Linux CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant destroy
 
 ```  
@@ -40,22 +40,22 @@ Open the terminal and use the below commands to build and boot the Linux CentOS 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Boot CentOS 7 VM using Vagrant.
+ # Boot Linux CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant up
 
- # SSH to CentOS 7 VM using Vagrant.
+ # SSH to Linux CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant ssh  
 
- # Provision CentOS 7 VM using Vagrant.
+ # Provision Linux CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant provision
  
- # Exit from CentOS 7 VM.
+ # Exit from Linux CentOS 7 VM.
  $ exit
 
- # Halt CentOS 7 VM using Vagrant.
+ # Halt Linux CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant halt 
 
- # Destroy CentOS 7 VM using Vagrant.
+ # Destroy Linux CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant destroy
 
 ```  
