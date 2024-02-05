@@ -53,3 +53,7 @@ $ sudo git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstar
 $ sudo chown -R $USER:$USER /opt/kickstart-linux
 
 ```   
+
+> [!TIP]
+> > To build VM's disable secure boot and enable virtualization in  BIOS settings. Entering the machine BIOS settings depends upon your brand and model, so please check the internet to find perfect way to do it. This has to be done in all sort of host machines whether Linux, Unix, or Windows.
+
