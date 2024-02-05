@@ -1,5 +1,5 @@
-![alt SloopStash logo](https://github.com/sloopstash/.github/blob/master/logo/transparent/vertical/light-2x.png)
+**[SloopStash](https://sloopstash.com/) is a cloud software provider to enhance team productivity and infrastructure security of IT and remote teams. SloopStash also provides training and consulting services on numerous trending technologies like DevOps, AWS cloud, and more.**
 
-**SloopStash is a cloud software provider to enhance team productivity and infrastructure security of IT and remote teams. SloopStash also provides training and consulting services on numerous trending technologies like DevOps, AWS cloud, and more.**
+<img src="https://github.com/sloopstash/.github/blob/master/logo/transparent/vertical/light-2x.png" width="100" height="100">
 
 [Website](https://sloopstash.com) | [LinkedIn](https://www.linkedin.com/company/sloopstash) | [GitHub](https://github.com/sloopstash) | [YouTube](https://www.youtube.com/c/sloopstash)
