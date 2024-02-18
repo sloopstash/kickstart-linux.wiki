@@ -11,22 +11,22 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Boot Linux Ubuntu 22.04 VM using Vagrant.
+ # Boot Ubuntu Linux 22.04 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant up
 
- # SSH to Linux Ubuntu 22.04 VM using Vagrant.
+ # SSH to Ubuntu Linux 22.04 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant ssh 
 
- # Provision Linux Ubuntu 22.04 VM using Vagrant.
+ # Provision Ubuntu Linux 22.04 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant provision
  
- # Exit from Linux Ubuntu 22.04 VM.
+ # Exit from Ubuntu Linux 22.04 VM.
  $ exit
 
- # Halt Linux Ubuntu 22.04 VM using Vagrant.
+ # Halt Ubuntu Linux 22.04 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant halt  
 
- # Destroy Linux Ubuntu 22.04 VM using Vagrant.
+ # Destroy Ubuntu Linux 22.04 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant destroy
 
 ```  
@@ -40,22 +40,22 @@ Open the terminal and use the below commands to build and boot the Ubuntu Linux 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Boot Linux Ubuntu 22.04 VM using Vagrant.
+ # Boot Ubuntu Linux 22.04 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant up
 
- # SSH to Linux Ubuntu 22.04 VM using Vagrant.
+ # SSH to Ubuntu Linux 22.04 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant ssh  
 
- # Provision Linux Ubuntu 22.04 VM using Vagrant.
+ # Provision Ubuntu Linux 22.04 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant provision
  
- # Exit from Linux Ubuntu 22.04 VM.
+ # Exit from Ubuntu Linux 22.04 VM.
  $ exit
 
- # Halt Linux Ubuntu 22.04 VM using Vagrant.
+ # Halt Ubuntu Linux 22.04 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant halt 
 
- # Destroy Linux Ubuntu 22.04 VM using Vagrant.
+ # Destroy Ubuntu Linux 22.04 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-22-04/virtualbox/amd64/server vagrant destroy
 
 ```  
