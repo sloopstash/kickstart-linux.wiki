@@ -4,30 +4,30 @@ Follow the instructions to build and manage CentOS Linux 7 virtual machine using
 ### AMD64 server edition  
 
 ##### Windows 10/11  
-Open Git Bash terminal in administrator mode and use the below commands to build and boot the CentOS 7 Linux virtual machine effectively.
+Open Git Bash terminal in administrator mode and use the below commands to build and boot the CentOS Linux 7 virtual machine effectively.
   
 ``` ruby 
 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Boot CentOS 7 Linux VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant up
+ # Boot CentOS Linux 7 VM using Vagrant.
+ $ VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant up
 
  # SSH to CentOS Linux 7 VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant ssh 
+ $ VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant ssh 
 
  # Provision CentOS Linux 7 VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant provision
+ $ VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant provision
  
  # Exit from CentOS Linux 7 VM.
  $ exit
 
  # Halt CentOS Linux 7 VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant halt  
+ $ VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant halt  
 
  # Destroy CentOS Linux 7 VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant destroy
+ $ VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant destroy
 
 ```  
   
@@ -41,21 +41,21 @@ Open the terminal and use the below commands to build and boot the CentOS Linux 
  $ cd /opt/kickstart-linux  
 
  # Boot CentOS Linux 7 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant up
+ $ sudo VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant up
 
  # SSH to CentOS Linux 7 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant ssh  
+ $ sudo VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant ssh  
 
  # Provision CentOS Linux 7 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant provision
+ $ sudo VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant provision
  
  # Exit from CentOS Linux 7 VM.
  $ exit
 
  # Halt CentOS Linux 7 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant halt 
+ $ sudo VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant halt 
 
  # Destroy CentOS Linux 7 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant destroy
+ $ sudo VAGRANT_CWD=./vagrant/centos-linux-7/virtualbox/amd64/server vagrant destroy
 
 ```  
