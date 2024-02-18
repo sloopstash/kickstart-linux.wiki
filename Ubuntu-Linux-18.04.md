@@ -13,22 +13,22 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  $ cd /opt/kickstart-linux  
 
  # Boot Linux Ubuntu 18.04 VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant up
+ $ VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant up
 
  # SSH to Linux Ubuntu 18.04 VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant ssh 
+ $ VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant ssh 
 
  # Provision Linux Ubuntu 18.04 VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant provision
+ $ VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant provision
  
  # Exit from Linux Ubuntu 18.04 VM.
  $ exit
 
  # Halt Linux Ubuntu 18.04 VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant halt  
+ $ VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant halt  
 
  # Destroy Linux Ubuntu 18.04 VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant destroy
+ $ VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant destroy
 
 ```  
   
@@ -43,21 +43,21 @@ Open the terminal and use the below commands to build and boot the Linux Ubuntu 
  $ cd /opt/kickstart-linux  
 
  # Boot Linux Ubuntu 18.04 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant up
+ $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant up
 
  # SSH to Linux Ubuntu 18.04 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant ssh  
+ $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant ssh  
 
  # Provision Linux Ubuntu 18.04 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant provision
+ $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant provision
  
  # Exit from Linux Ubuntu 18.04 VM.
  $ exit
 
  # Halt Linux Ubuntu 18.04 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant halt 
+ $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant halt 
 
  # Destroy Linux Ubuntu 18.04 VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/ubuntu-18-04/virtualbox/amd64/server vagrant destroy
+ $ sudo VAGRANT_CWD=./vagrant/ubuntu-linux-18-04/virtualbox/amd64/server vagrant destroy
 
 ```  
