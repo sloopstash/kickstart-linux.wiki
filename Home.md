@@ -29,7 +29,7 @@ Please follow the instructions mentioned below to install and configure the tool
 $ git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstart-linux
 
 # Change ownership of Linux starter-kit directory.
-$ sudo chown -R $USER:$USER /opt/kickstart-linux
+$ chown -R $USER:$USER /opt/kickstart-linux
 ```
 
 **Mac**
