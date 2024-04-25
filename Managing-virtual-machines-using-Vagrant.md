@@ -1,13 +1,13 @@
 Follow the below instructions to build and manage virtual machines using Vagrant.
 
 ### Windows 10/11
-Open Git Bash terminal in administrator mode and use the below commands to build and boot virtual machines effectively.
+Open Git Bash terminal in administrator mode and use the below commands to build and boot virtual machines effectively. [Refer Environment variables input options.](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Vagrant#Guidance-to-set-environment-variables)
   
 ``` ruby 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux
 
- # Set Environment Variables.[refer here for input options](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Vagrant#Guidance-to-set-environment-variables)
+ # Set Environment variables.
  $ export OS_NAME=input
  $ export HYPERVISOR=input
  $ export OS_ARCHITECTURE=input
@@ -34,14 +34,14 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 ```  
  
 ### Linux Ubuntu & Mac
-Open the terminal and use the below commands to build and boot virtual machine effectively.
+Open the terminal and use the below commands to build and boot virtual machine effectively. [Refer Environment variables input options.](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Vagrant#Guidance-to-set-environment-variables)
 
 ``` ruby 
 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Set Environment Variables.(refer here for input options)
+ # Set Environment variables.
  $ export OS_NAME=input
  $ export HYPERVISOR=input
  $ export OS_ARCHITECTURE=input
