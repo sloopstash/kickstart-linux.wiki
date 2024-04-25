@@ -78,7 +78,7 @@ To get the detailed idea on the OS distributions list check [kickstart-linux](ht
 
 ``` python 
 
-OS_name_expected values:  
+OS_name expected values:  
 * alma-linux-8 
 * alma-linux-9 
 * amazon-linux-2 
@@ -88,15 +88,15 @@ OS_name_expected values:
 * ubuntu-linux-18-04
 * ubuntu-linux-22-04  
 
-Hypervisor_expected values: 
+Hypervisor expected values: 
 * virtualbox
 * vmware  
 
-Architecture_expected values: 
+Architecture expected values: 
 * amd64
 * arm64  
 
-OS_edition_expected values: 
+OS_edition expected values: 
 * server
 * desktop  
 ``` 
