@@ -1,0 +1,94 @@
+##### Follow the instructions to build and manage below virtual machines using Vagrant.
+
+### Windows 10/11
+Open Git Bash terminal in administrator mode and use the below commands to build and boot virtual machines effectively.
+  
+``` ruby 
+ # Switch to Linux starter-kit directory.
+ $ cd /opt/kickstart-linux
+
+ # Set Environment Variables. (refer here for input options)
+ $ export OS_NAME=input
+ $ export HYPERVISOR=input
+ $ export OS_ARCHITECTURE=input
+ $ export OS_EDITION=input
+
+ # Boot VM using Vagrant.
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
+
+ # SSH to VM using Vagrant.
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh 
+
+ # Provision VM using Vagrant.
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant provision
+ 
+ # Exit from VM.
+ $ exit
+
+ # Halt VM using Vagrant.
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant halt  
+
+ # Destroy VM using Vagrant.
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy
+
+```  
+ 
+### Linux Ubuntu & Mac
+Open the terminal and use the below commands to build and boot virtual machine effectively.
+
+``` ruby 
+
+ # Switch to Linux starter-kit directory.
+ $ cd /opt/kickstart-linux  
+
+ # Set Environment Variables.(refer here for input options)
+ $ export OS_NAME=input
+ $ export HYPERVISOR=input
+ $ export OS_ARCHITECTURE=input
+ $ export OS_EDITION=input
+
+ # Boot VM using Vagrant.
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
+
+ # SSH to VM using Vagrant.
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh  
+
+ # Provision VM using Vagrant.
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant provision
+ 
+ # Exit from VM.
+ $ exit
+
+ # Halt VM using Vagrant.
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant halt 
+
+ # Destroy VM using Vagrant.
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy 
+
+```  
+### Guidance to set environmet variables:
+
+``` ruby 
+
+os_name_expected values:  
+* alma-linux-8 
+* alma-linux-9 
+* amazon-linux-2 
+* centos-linux-7
+* rocky-linux-8
+* rocky-linux-9
+* ubuntu-linux-18-04
+* ubuntu-linux-22-04  
+
+hypervisor_expected values: 
+* virtualbox
+* vmware  
+
+architecture_expected values: 
+* amd64
+* arm64  
+
+os_edition_expected values: 
+* server
+* desktop  
+``` 
