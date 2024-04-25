@@ -74,7 +74,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
 
 Set the environment variables based on the required OS distribution, OS edition and available hypervisor based on your system architecture. 
 > [!TIP]
-To get the detailed idea on the OS distributions list check [kickstart-linux](https://github.com/sloopstash/kickstart-linux/tree/master/vagrant).
+To get the detailed idea on the OS distributions list check [kickstart-linux](https://github.com/sloopstash/kickstart-linux/tree/master/vagrant) repository.
 
 ``` python 
 
