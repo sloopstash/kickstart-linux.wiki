@@ -1,7 +1,9 @@
 Follow the below instructions to build and manage virtual machines using Vagrant.
 
 ### Windows 10/11
-Open Git Bash terminal in administrator mode and use the below commands to build and boot virtual machines effectively. [Refer Environment variables input options.](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Vagrant#Guidance-to-set-environment-variables)
+Open Git Bash terminal in administrator mode and use the below commands to build and boot virtual machines effectively. 
+> [!TIP] 
+[Refer Environment variables input options](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Vagrant#Guidance-to-set-environment-variables)
   
 ``` ruby 
  # Switch to Linux starter-kit directory.
@@ -34,7 +36,9 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 ```  
  
 ### Linux Ubuntu & Mac
-Open the terminal and use the below commands to build and boot virtual machine effectively. [Refer Environment variables input options.](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Vagrant#Guidance-to-set-environment-variables)
+Open the terminal and use the below commands to build and boot virtual machine effectively. 
+> [!TIP]
+[Refer Environment variables input options.](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Vagrant#Guidance-to-set-environment-variables)
 
 ``` ruby 
 
@@ -66,11 +70,11 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy 
 
 ```  
-### Guidance to set environment variables
+### Guidance to set Environment variables
 
-``` ruby 
+``` python 
 
-os_name_expected values:  
+OS_name_expected values:  
 * alma-linux-8 
 * alma-linux-9 
 * amazon-linux-2 
@@ -80,15 +84,15 @@ os_name_expected values:
 * ubuntu-linux-18-04
 * ubuntu-linux-22-04  
 
-hypervisor_expected values: 
+Hypervisor_expected values: 
 * virtualbox
 * vmware  
 
-architecture_expected values: 
+Architecture_expected values: 
 * amd64
 * arm64  
 
-os_edition_expected values: 
+OS_edition_expected values: 
 * server
 * desktop  
 ``` 
