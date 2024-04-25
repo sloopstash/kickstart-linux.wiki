@@ -66,7 +66,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy 
 
 ```  
-### Guidance to set environmet variables:
+### Guidance to set environment variables
 
 ``` ruby 
 
