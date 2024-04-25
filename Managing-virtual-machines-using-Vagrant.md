@@ -7,7 +7,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux
 
- # Set Environment Variables. (refer here for input options)
+ # Set Environment Variables.[(refer here for input options)](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Vagrant/Guidance-to-set-environment-variables).
  $ export OS_NAME=input
  $ export HYPERVISOR=input
  $ export OS_ARCHITECTURE=input
