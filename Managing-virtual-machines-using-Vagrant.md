@@ -72,6 +72,8 @@ Open the terminal and use the below commands to build and boot virtual machine e
 ```  
 ### Guidance to set Environment variables
 
+Set the environment variables based on the required OS distributions, OS edition and available hypervisor based on your system architecture. 
+
 ``` python 
 
 OS_name_expected values:  
