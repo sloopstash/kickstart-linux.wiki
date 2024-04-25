@@ -1,4 +1,4 @@
-##### Follow the instructions to build and manage below virtual machines using Vagrant.
+Follow the below instructions to build and manage virtual machines using Vagrant.
 
 ### Windows 10/11
 Open Git Bash terminal in administrator mode and use the below commands to build and boot virtual machines effectively.
