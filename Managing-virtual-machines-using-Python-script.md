@@ -14,6 +14,8 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  $ export HYPERVISOR=$value
  $ export OS_ARCHITECTURE=$value
  $ export OS_EDITION=$value
+ $ export HOST_OS=$value
+
  
  # Sample Environment variables. For further reference navigate to 
    Guidance to set Environment variables section at the bottom. 
@@ -22,6 +24,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  $ export HYPERVISOR=virtualbox
  $ export OS_ARCHITECTURE=amd64
  $ export OS_EDITION=server
+ $ export HOST_OS=windows
 
  # Boot VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
@@ -58,6 +61,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ export HYPERVISOR=$value
  $ export OS_ARCHITECTURE=$value
  $ export OS_EDITION=$value
+ $ export HOST_OS=$value
 
  # Sample Environment variables. For further reference navigate to 
    Guidance to set Environment variables section at the bottom. 
@@ -66,6 +70,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ export HYPERVISOR=virtualbox
  $ export OS_ARCHITECTURE=amd64
  $ export OS_EDITION=server
+ $ export HOST_OS=mac or ubuntu
 
  # Boot VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
