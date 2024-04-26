@@ -46,7 +46,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 ### Linux Ubuntu & Mac
 Open the terminal and use the below commands to build and boot virtual machine effectively. 
 > [!TIP]
-[Refer Environment variables input options.](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Vagrant#Guidance-to-set-environment-variables)
+[Refer Environment variables input options.](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Python-script#Guidance-to-set-environment-variables)
 
 ``` ruby 
 
