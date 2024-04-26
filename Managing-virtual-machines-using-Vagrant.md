@@ -15,7 +15,9 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  $ export OS_ARCHITECTURE=$value
  $ export OS_EDITION=$value
  
- # Sample Environment variables. For further reference navigate to Guidance to set Environment variables section at the bottom. 
+ # Sample Environment variables. For further reference navigate to 
+   Guidance to set Environment variables section at the bottom. 
+
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
  $ export OS_ARCHITECTURE=amd64
@@ -57,7 +59,8 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ export OS_ARCHITECTURE=$value
  $ export OS_EDITION=$value
 
- # Sample Environment variables. For further reference navigate to Guidance to set Environment variables section at the bottom. 
+ # Sample Environment variables. For further reference navigate to 
+   Guidance to set Environment variables section at the bottom. 
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
  $ export OS_ARCHITECTURE=amd64
