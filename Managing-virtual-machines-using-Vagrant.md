@@ -10,10 +10,10 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  $ cd /opt/kickstart-linux
 
  # Set Environment variables.
- $ export OS_NAME=input
- $ export HYPERVISOR=input
- $ export OS_ARCHITECTURE=input
- $ export OS_EDITION=input
+ $ export OS_NAME=$value
+ $ export HYPERVISOR=$value
+ $ export OS_ARCHITECTURE=$value
+ $ export OS_EDITION=$value
 
  # Boot VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
@@ -46,10 +46,10 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ cd /opt/kickstart-linux  
 
  # Set Environment variables.
- $ export OS_NAME=input
- $ export HYPERVISOR=input
- $ export OS_ARCHITECTURE=input
- $ export OS_EDITION=input
+ $ export OS_NAME=$value
+ $ export HYPERVISOR=$value
+ $ export OS_ARCHITECTURE=$value
+ $ export OS_EDITION=$value
 
  # Boot VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
