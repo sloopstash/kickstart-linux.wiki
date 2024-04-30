@@ -1,8 +1,8 @@
 Follow the below instructions to build and manage virtual machines using Python script.
   
-## Install Python module
+### Install Python module
 
-### Windows
+**Windows**
 
 *   Download the latest [Python](https://www.python.org/ftp/python/3.12.3/python-3.12.3-amd64.exe) installer.
 *   Open the installer,Check the box Add Python.exe to Path at the bottom.
@@ -26,11 +26,14 @@ Follow the below instructions to build and manage virtual machines using Python 
  # Install python module.
  $ pip install python-vagrant
 ```
-### Mac
+**Mac**
 
 ``` ruby
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux
+
+ # Install python module.
+ $ brew install python3
 
  # Check Python version.
  $ python3 --version
@@ -42,7 +45,7 @@ Follow the below instructions to build and manage virtual machines using Python 
  $ pip3 install python-vagrant
 ```
 
-### Ubuntu Linux
+**Ubuntu Linux**
 
 ``` ruby
  # Switch to Linux starter-kit directory.
@@ -59,14 +62,16 @@ Follow the below instructions to build and manage virtual machines using Python 
  $ pip install python-vagrant
 ```
 
-### Windows 10/11
+###  Build and Manage Virtual machines
+
+**Windows 10/11**
 Open Git Bash terminal in administrator mode and use the below commands to build and boot virtual machines effectively. 
 > [!TIP] 
 [Refer Environment variables input options](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Python-script#Guidance-to-set-environment-variables)
   
 ``` ruby 
  # Switch to Linux starter-kit directory.
- $ cd /opt/kickstart-linux
+ $ cd /opt/kickstart-linux/bin
 
  # Set Environment variables.
  $ export OS_NAME=$value
@@ -86,22 +91,22 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  $ export HOST_OS=windows
 
  # Boot VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
+ $ python -E vm.py --action start
 
  # SSH to VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh 
+ $ python -E vm.py --action ssh
 
  # Provision VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant provision
+ $ python -E vm.py --action provision
  
  # Exit from VM.
  $ exit
 
  # Halt VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant halt  
+ $ python -E vm.py --action stop
 
  # Destroy VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy
+ $ python -E vm.py --action destroy
 
 ```  
  
@@ -113,7 +118,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
 ``` ruby 
 
  # Switch to Linux starter-kit directory.
- $ cd /opt/kickstart-linux  
+ $ cd /opt/kickstart-linux/bin  
 
  # Set Environment variables.
  $ export OS_NAME=$value
@@ -132,22 +137,22 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ export HOST_OS=mac or ubuntu
 
  # Boot VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
+ $ sudo python3 -E vm.py --action start
 
  # SSH to VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh  
+ $ sudo python3 -E vm.py --action ssh  
 
  # Provision VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant provision
+ $ sudo python3 -E vm.py --action provision
  
  # Exit from VM.
  $ exit
 
  # Halt VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant halt 
+ $ sudo python3 -E vm.py --action stop
 
  # Destroy VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy 
+ $ sudo python3 -E vm.py --action destroy
 
 ```  
 ### Guidance to set Environment variables
