@@ -1,5 +1,3 @@
-Follow the below instructions to build and manage virtual machines using Python script.
-  
 ### Install Python module
 
 **Windows**
@@ -64,11 +62,9 @@ Follow the below instructions to build and manage virtual machines using Python 
 
 ###  Build and Manage Virtual machines
 
-**Windows 10/11**
+**Windows 10/11**  
 Open Git Bash terminal in administrator mode and use the below commands to build and boot virtual machines effectively. 
-> [!TIP] 
-[Refer Environment variables input options](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Python-script#Guidance-to-set-environment-variables)
-  
+
 ``` ruby 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux/bin
@@ -82,7 +78,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 
  
  # Sample Environment variables. For further reference navigate to 
-   Guidance to set Environment variables section at the bottom. 
+   Guidance to set Environment variables section at the bottom of the page. 
 
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
@@ -112,8 +108,6 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  
 ### Linux Ubuntu & Mac
 Open the terminal and use the below commands to build and boot virtual machine effectively. 
-> [!TIP]
-[Refer Environment variables input options.](https://github.com/sloopstash/kickstart-linux/wiki/Managing-virtual-machines-using-Python-script#Guidance-to-set-environment-variables)
 
 ``` ruby 
 
@@ -128,7 +122,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ export HOST_OS=$value
 
  # Sample Environment variables. For further reference navigate to 
-   Guidance to set Environment variables section at the bottom. 
+   Guidance to set Environment variables section at the bottom of the page. 
 
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
@@ -137,22 +131,22 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ export HOST_OS=mac or ubuntu
 
  # Boot VM using Vagrant.
- $ sudo python3 -E vm.py --action start
+ $ sudo -E ./vm.py --action start
 
  # SSH to VM using Vagrant.
- $ sudo python3 -E vm.py --action ssh  
+ $ sudo -E ./vm.py --action ssh  
 
  # Provision VM using Vagrant.
- $ sudo python3 -E vm.py --action provision
+ $ sudo -E ./vm.py --action provision
  
  # Exit from VM.
  $ exit
 
  # Halt VM using Vagrant.
- $ sudo python3 -E vm.py --action stop
+ $ sudo -E ./vm.py --action stop
 
  # Destroy VM using Vagrant.
- $ sudo python3 -E vm.py --action destroy
+ $ sudo -E ./vm.py --action destroy
 
 ```  
 ### Guidance to set Environment variables
