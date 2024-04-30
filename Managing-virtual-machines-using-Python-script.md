@@ -113,7 +113,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 
 ```  
  
-### Linux Ubuntu & Mac
+**Linux Ubuntu & Mac**
   
 Open the terminal and use the below commands to build and boot virtual machine effectively. 
 
