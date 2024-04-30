@@ -3,7 +3,7 @@
 **Windows**
 
 *   Download the latest [Python](https://www.python.org/ftp/python/3.12.3/python-3.12.3-amd64.exe) installer.
-*   Open the installer,Check the box Add Python.exe to Path at the bottom.
+*   Open the installer, check the box Add Python.exe to Path at the bottom.
 *   Click customise installation.
 *   All Optional features should have already been checked. Click Next.
 *   In Advanced option, check Install for all users.
