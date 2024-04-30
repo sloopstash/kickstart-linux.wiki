@@ -39,7 +39,7 @@ Follow the below instructions to build and manage virtual machines using Python 
  $ pip3 --version
 
  # Install python module.
- $ pip install python-vagrant
+ $ pip3 install python-vagrant
 ```
 
 ### Ubuntu Linux
@@ -52,7 +52,7 @@ Follow the below instructions to build and manage virtual machines using Python 
  $ python3 --version
 
  # Install pip.
- $ apt install python3-pip
+ $ sudo apt install python3-pip
  $ pip3 --version
 
  # Install python module.
