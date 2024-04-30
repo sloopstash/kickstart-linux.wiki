@@ -33,9 +33,6 @@ Open the terminal and run the below commands.
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux
 
- # Install python module.
- $ brew install python3
-
  # Check Python version.
  $ python3 --version
 
@@ -60,6 +57,8 @@ Open the terminal and run the below commands.
 
  # Install pip.
  $ sudo apt install python3-pip
+
+ # Check pip version.
  $ pip3 --version
 
  # Install python module.
