@@ -8,8 +8,9 @@
 *   All Optional features should have already been checked. Click Next.
 *   In Advanced option, check Install for all users.
 *   Then, customise installation location to C:/Program Files/Git.
-*   Now proceed with Install and Finish prompts to install Python.
-*   Open the Git Bash terminal and run below commands.
+*   Now proceed with Install and Finish prompts to install Python.  
+  
+Open the Git Bash terminal and run the below commands.
 
 ``` ruby
  # Switch to Linux starter-kit directory.
@@ -24,7 +25,9 @@
  # Install python module.
  $ pip install python-vagrant
 ```
-**Mac**
+**Mac**  
+
+Open the terminal and run the below commands.  
 
 ``` ruby
  # Switch to Linux starter-kit directory.
@@ -43,7 +46,10 @@
  $ pip3 install python-vagrant
 ```
 
-**Ubuntu Linux**
+**Ubuntu Linux**  
+  
+Open the terminal and run the below commands.  
+
 
 ``` ruby
  # Switch to Linux starter-kit directory.
@@ -63,6 +69,7 @@
 ###  Build and Manage Virtual machines
 
 **Windows 10/11**  
+  
 Open Git Bash terminal in administrator mode and use the below commands to build and boot virtual machines effectively. 
 
 ``` ruby 
@@ -78,7 +85,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 
  
  # Sample Environment variables. For further reference navigate to 
-   Guidance to set Environment variables section at the bottom of the page. 
+ Guidance to set Environment variables section at the bottom of the page. 
 
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
@@ -107,6 +114,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 ```  
  
 ### Linux Ubuntu & Mac
+  
 Open the terminal and use the below commands to build and boot virtual machine effectively. 
 
 ``` ruby 
@@ -122,7 +130,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
  $ export HOST_OS=$value
 
  # Sample Environment variables. For further reference navigate to 
-   Guidance to set Environment variables section at the bottom of the page. 
+ Guidance to set Environment variables section at the bottom of the page. 
 
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
