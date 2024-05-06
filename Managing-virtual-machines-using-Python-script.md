@@ -78,7 +78,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  # Set Environment variables.
  $ export OS_NAME=$value
  $ export HYPERVISOR=$value
- $ export OS_ARCHITECTURE=$value
+ $ export ARCHITECTURE=$value
  $ export OS_EDITION=$value
  $ export HOST_OS=$value
 
@@ -88,7 +88,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
- $ export OS_ARCHITECTURE=amd64
+ $ export ARCHITECTURE=amd64
  $ export OS_EDITION=server
  $ export HOST_OS=windows
 
@@ -124,7 +124,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
  # Set Environment variables.
  $ export OS_NAME=$value
  $ export HYPERVISOR=$value
- $ export OS_ARCHITECTURE=$value
+ $ export ARCHITECTURE=$value
  $ export OS_EDITION=$value
  $ export HOST_OS=$value
 
@@ -133,7 +133,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
 
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
- $ export OS_ARCHITECTURE=amd64
+ $ export ARCHITECTURE=amd64
  $ export OS_EDITION=server
  $ export HOST_OS=mac or ubuntu
 
