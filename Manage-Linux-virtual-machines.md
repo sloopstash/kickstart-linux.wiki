@@ -59,7 +59,7 @@ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagran
 $ exit
 ```
 
-### Mac & Linux
+### Mac and Linux
 Open the terminal and use the below commands to build and manage Linux virtual machines effectively.
 
 ```bash
