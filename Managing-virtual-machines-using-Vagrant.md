@@ -12,7 +12,7 @@ Open Git Bash terminal in administrator mode and use the below commands to build
  # Set Environment variables.
  $ export OS_NAME=$value
  $ export HYPERVISOR=$value
- $ export OS_ARCHITECTURE=$value
+ $ export ARCHITECTURE=$value
  $ export OS_EDITION=$value
  
  # Sample Environment variables. For further reference navigate to 
@@ -20,26 +20,26 @@ Open Git Bash terminal in administrator mode and use the below commands to build
 
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
- $ export OS_ARCHITECTURE=amd64
+ $ export ARCHITECTURE=amd64
  $ export OS_EDITION=server
 
  # Boot VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant up
 
  # SSH to VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh 
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant ssh 
 
  # Provision VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant provision
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant provision
  
  # Exit from VM.
  $ exit
 
  # Halt VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant halt  
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant halt  
 
  # Destroy VM using Vagrant.
- $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy
+ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant destroy
 
 ```  
  
@@ -56,7 +56,7 @@ Open the terminal and use the below commands to build and boot virtual machine e
  # Set Environment variables.
  $ export OS_NAME=$value
  $ export HYPERVISOR=$value
- $ export OS_ARCHITECTURE=$value
+ $ export ARCHITECTURE=$value
  $ export OS_EDITION=$value
 
  # Sample Environment variables. For further reference navigate to 
@@ -64,26 +64,26 @@ Open the terminal and use the below commands to build and boot virtual machine e
 
  $ export OS_NAME=ubuntu-linux-22-04
  $ export HYPERVISOR=virtualbox
- $ export OS_ARCHITECTURE=amd64
+ $ export ARCHITECTURE=amd64
  $ export OS_EDITION=server
 
  # Boot VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant up
 
  # SSH to VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh  
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant ssh  
 
  # Provision VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant provision
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant provision
  
  # Exit from VM.
  $ exit
 
  # Halt VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant halt 
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant halt 
 
  # Destroy VM using Vagrant.
- $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy 
+ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$ARCHITECTURE/$OS_EDITION vagrant destroy 
 
 ```  
 ### Guidance to set Environment variables
