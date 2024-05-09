@@ -23,7 +23,7 @@
 * vmware
 
 # Store environment variables.
-$ export OS_NAME=ubuntu-linux-22-04
+$ export OS_NAME=ubuntu-linux-18-04
 $ export OS_ARCHITECTURE=amd64
 $ export OS_EDITION=server
 $ export HYPERVISOR=virtualbox
