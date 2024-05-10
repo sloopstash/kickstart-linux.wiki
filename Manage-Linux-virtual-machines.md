@@ -43,6 +43,12 @@ $ cd /opt/kickstart-linux
 # Boot Linux VM using Vagrant.
 $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
 
+# SSH to Linux VM using Vagrant.
+$ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh
+
+# Exit from Linux VM.
+$ exit
+
 # Halt Linux VM using Vagrant.
 $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant halt
 
@@ -52,11 +58,6 @@ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagran
 # Destroy Linux VM using Vagrant.
 $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy
 
-# SSH to Linux VM using Vagrant.
-$ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh
-
-# Exit from Linux VM.
-$ exit
 ```
 
 ### Mac and Linux
