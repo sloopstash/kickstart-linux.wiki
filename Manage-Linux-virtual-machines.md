@@ -1,5 +1,5 @@
 > [!IMPORTANT]
->>Execute below instructions with required tools and [Linux](https://github.com/sloopstash/kickstart-linux/wiki/Manage-Linux-virtual-machines) starter-kit
+[Home](https://github.com/sloopstash/kickstart-linux/wiki/Manage-Linux-virtual-machines)
 ## Configure environment variables
 ```bash
 # Allowed values for $OS_NAME variable.
