@@ -1,5 +1,5 @@
 > [!TIP] 
-Check requirements at [Home](https://github.com/sloopstash/kickstart-linux/wiki/Manage-Linux-virtual-machines) page.
+Check requirements at [Home](https://github.com/sloopstash/kickstart-linux/wiki) page.
 ## Configure environment variables
 ```bash
 # Allowed values for $OS_NAME variable.
