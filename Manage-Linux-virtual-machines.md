@@ -16,11 +16,11 @@ Check requirements at [Home](https://github.com/sloopstash/kickstart-linux/wiki)
 * amd64
 * arm64
 
-# Allowed values for $OS_EDITION variables.
+# Allowed values for $OS_EDITION variable.
 * server
 * desktop
 
-# Allowed values for $HYPERVISOR variables.
+# Allowed values for $HYPERVISOR variable.
 * virtualbox
 * vmware
 
