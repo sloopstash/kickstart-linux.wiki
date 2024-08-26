@@ -21,9 +21,6 @@ Please follow the instructions mentioned below to install and configure the tool
 ```powershell
 # Download Linux starter-kit from GitHub to local filesystem path.
 $ git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstart-linux
-
-# Change ownership of Linux starter-kit directory.
-$ chown -R $USER:$USER /opt/kickstart-linux
 ```
 
 ### Mac
