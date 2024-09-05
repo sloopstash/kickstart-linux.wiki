@@ -1,5 +1,3 @@
-> [!TIP] 
-Check requirements at [Home](https://github.com/sloopstash/kickstart-linux/wiki) page.
 ## Configure environment variables
 ```bash
 # Allowed values for $OS_NAME variable.
@@ -38,7 +36,7 @@ Follow the instructions to build and manage Linux virtual machines using Vagrant
 ### Windows
 Open the **Git Bash** terminal in **administrator** mode and use the below commands to build and manage Linux virtual machines effectively.
 
-```bash
+```powershell
 # Switch to Linux starter-kit directory.
 $ cd /opt/kickstart-linux
 
@@ -86,5 +84,5 @@ $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION v
 
 # Destroy Linux VM using Vagrant.
 $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy
-
 ```
+

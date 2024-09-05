@@ -40,3 +40,4 @@ $ sudo git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstar
 # Change ownership of Linux starter-kit directory.
 $ sudo chown -R $USER:$USER /opt/kickstart-linux
 ```
+
