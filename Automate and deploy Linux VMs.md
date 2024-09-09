@@ -1,4 +1,5 @@
 ## Configure environment variables
+### Supported environment variables
 ```bash
 # Allowed values for $OS_NAME variable.
 * centos-linux-7
@@ -21,9 +22,12 @@
 # Allowed values for $HYPERVISOR variable.
 * virtualbox
 * vmware
+```
 
+### Set environment variables
+```bash
 # Store environment variables.
-$ export OS_NAME=ubuntu-linux-18-04
+$ export OS_NAME=ubuntu-linux-22-04
 $ export OS_ARCHITECTURE=amd64
 $ export OS_EDITION=server
 $ export HYPERVISOR=virtualbox
@@ -31,10 +35,11 @@ $ export HYPERVISOR=virtualbox
 
 
 ## Manage Linux VMs using Vagrant
-Follow the instructions to build and manage Linux VMs using Vagrant.
-
 ### Windows
-Open the **Git Bash** terminal in **administrator** mode and use the below commands to build and manage Linux VMs effectively.
+You can use the below commands to create, deploy, and automate Linux VMs on the Windows operating system using Vagrant.
+
+1. Open the **Git Bash** terminal in **administrator** mode.
+2. Execute the below commands in the Git Bash terminal to build, deploy, and automate Linux VMs.
 
 ```powershell
 # Switch to Linux starter-kit directory.
@@ -61,7 +66,10 @@ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagran
 ```
 
 ### Mac and Linux
-Open the terminal and use the below commands to build and manage Linux VMs effectively.
+You can use the following commands to build, deploy, and automate Linux VMs on a Mac or Linux operating system using Vagrant.
+
+1. Open the terminal.
+2. Execute the below commands in the terminal to build, deploy, and automate Linux VMs.
 
 ```bash
 # Switch to Linux starter-kit directory.
