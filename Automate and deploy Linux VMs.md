@@ -1,6 +1,6 @@
 ## Configure environment variables
 ### Supported environment variables
-```bash
+```ini
 # Allowed values for $OS_NAME variable.
 * centos-linux-7
 * ubuntu-linux-18-04
@@ -62,7 +62,6 @@ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagran
 
 # Destroy Linux VM using Vagrant.
 $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy
-
 ```
 
 ### Mac and Linux
