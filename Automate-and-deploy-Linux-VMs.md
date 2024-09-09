@@ -30,11 +30,11 @@ $ export HYPERVISOR=virtualbox
 ```
 
 
-## Manage Linux virtual machines using Vagrant
-Follow the instructions to build and manage Linux virtual machines using Vagrant.
+## Manage Linux VMs using Vagrant
+Follow the instructions to build and manage Linux VMs using Vagrant.
 
 ### Windows
-Open the **Git Bash** terminal in **administrator** mode and use the below commands to build and manage Linux virtual machines effectively.
+Open the **Git Bash** terminal in **administrator** mode and use the below commands to build and manage Linux VMs effectively.
 
 ```powershell
 # Switch to Linux starter-kit directory.
@@ -61,7 +61,7 @@ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagran
 ```
 
 ### Mac and Linux
-Open the terminal and use the below commands to build and manage Linux virtual machines effectively.
+Open the terminal and use the below commands to build and manage Linux VMs effectively.
 
 ```bash
 # Switch to Linux starter-kit directory.
